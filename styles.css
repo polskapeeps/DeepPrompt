@@ -213,6 +213,112 @@ html:not(.dark) .btn-secondary:hover {
     color: #1f2937; /* gray-800 */
 }
 
+/* Image to Prompt Section */
+.image-drop-zone {
+    border: 2px dashed rgba(139, 92, 246, 0.45);
+    border-radius: 0.75rem;
+    padding: 2.5rem 1.5rem;
+    min-height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+    position: relative;
+}
+html.dark .image-drop-zone {
+    background: rgba(26, 26, 26, 0.6);
+    border-color: rgba(124, 58, 237, 0.55);
+}
+html:not(.dark) .image-drop-zone {
+    background: rgba(255, 255, 255, 0.8);
+    border-color: rgba(139, 92, 246, 0.35);
+}
+.image-drop-zone:hover,
+.image-drop-zone:focus {
+    border-color: #8B5CF6;
+    transform: translateY(-2px);
+    outline: none;
+}
+.image-drop-zone.dragover {
+    border-style: solid;
+    border-color: #7C3AED;
+    background: rgba(124, 58, 237, 0.1);
+}
+.image-drop-zone.has-image {
+    border-style: solid;
+    border-color: rgba(124, 58, 237, 0.65);
+}
+
+.image-preview-card {
+    border-radius: 0.75rem;
+    overflow: hidden;
+    padding: 1rem;
+    transition: box-shadow 0.2s ease;
+    border: 1px solid;
+}
+html.dark .image-preview-card {
+    background: rgba(37, 37, 37, 0.75);
+    border-color: #303030;
+}
+html:not(.dark) .image-preview-card {
+    background: rgba(255, 255, 255, 0.85);
+    border-color: #e5e7eb;
+}
+.image-preview-card img {
+    border-radius: 0.5rem;
+    width: 100%;
+    max-height: 260px;
+    object-fit: cover;
+}
+
+.image-insights {
+    border: 1px solid;
+    border-radius: 0.75rem;
+    padding: 1.25rem;
+    transition: border-color 0.2s ease;
+}
+html.dark .image-insights {
+    border-color: #303030;
+    background: rgba(26, 26, 26, 0.6);
+}
+html:not(.dark) .image-insights {
+    border-color: #e5e7eb;
+    background: rgba(255, 255, 255, 0.7);
+}
+
+.color-chip {
+    width: 46px;
+    height: 46px;
+    border-radius: 0.75rem;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 10px 18px -8px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+.color-chip span {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 0.25rem;
+    font-size: 0.65rem;
+    font-weight: 600;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+    color: #f9fafb;
+}
+html:not(.dark) .color-chip {
+    border-color: rgba(17, 24, 39, 0.12);
+}
+
+@media (max-width: 640px) {
+    .image-drop-zone {
+        min-height: 180px;
+        padding: 2rem 1.25rem;
+    }
+}
+
 /* Section Header Styling */
 .section-header {
     display: flex;
